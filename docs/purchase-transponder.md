@@ -15,6 +15,6 @@ You can manufacture them at [JLCPCB](https://jlcpcb.com), a popular Chinese fabh
 
 Being an open source project, anyone can sell them. For a small amounts, ask around at [rctech forum](https://rctech.net/forum/radio-electronics/1137693-openstint-laptiming-decoder.html). If you need larger quantities, go to JLCPCB.
 
-* *Attila Zseller* - zsellera@gmail.com - EU only, as untracked mail; assembled, pre-programmed panels. €30/panel + €5 shipping; 2 panels max.
+* *Attila Zseller* - zsellera@gmail.com - I'm out of stock, and won't re-order until January/February.
 
 **If you have spares to sell, ping me or send a PR with your details. Most people want a single panel and aren't quite willing to place a $200 MOQ order, let alone learn how to program these embedded devices. Serving your community this way would give this project a great kickstart. Thanks!** 
